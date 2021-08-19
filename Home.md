@@ -49,3 +49,13 @@ CREATE VIEW ingest.vw_pk3_001nsvia_13 AS SELECT * FROM ingest.feature_asIs WHERE
 CREATE VIEW ingest.vw_pk3_001via_9 AS SELECT * FROM ingest.feature_asIs WHERE file_id=9;
 CREATE VIEW ingest.vw_pk3_001via_10 AS SELECT * FROM ingest.feature_asIs WHERE file_id=10;
 ```
+Depois rodar no terminal:
+```sh
+pg_dump -n ingest postgres://postgres@localhost/ingest2 | gzip > COLOMBIA_pg_dump_2021-08-16.sql.gz
+```
+para recuperar para uma base `test` usar:
+
+```sh
+gunzip COLOMBIA_pg_dump_2021-08-16.sql.gz | psql postgres://postgres@localhost/test
+```
+
