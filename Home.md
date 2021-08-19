@@ -32,3 +32,20 @@ FROM (
 ) t;
 ```
 
+Faltou UNION, por hora vai
+
+
+```sql
+CREATE VIEW ingest.vw_pk1_001block AS SELECT * FROM ingest.feature_asIs WHERE file_id=3;
+CREATE VIEW ingest.vw_pk1_001genericvia AS SELECT * FROM ingest.feature_asIs WHERE file_id=2;
+CREATE VIEW ingest.vw_pk1_001geoaddress AS SELECT * FROM ingest.feature_asIs WHERE file_id=4;
+CREATE VIEW ingest.vw_pk1_001via AS SELECT * FROM ingest.feature_asIs WHERE file_id=1;
+CREATE VIEW ingest.vw_pk2_001geoaddress AS SELECT * FROM ingest.feature_asIs WHERE file_id=6;
+CREATE VIEW ingest.vw_pk2_001via AS SELECT * FROM ingest.feature_asIs WHERE file_id=5;
+CREATE VIEW ingest.vw_pk3_001block AS SELECT * FROM ingest.feature_asIs WHERE file_id=12;
+CREATE VIEW ingest.vw_pk3_001geoaddress_7 AS SELECT * FROM ingest.feature_asIs WHERE file_id=7;
+CREATE VIEW ingest.vw_pk3_001geoaddress_8 AS SELECT * FROM ingest.feature_asIs WHERE file_id=8;
+CREATE VIEW ingest.vw_pk3_001nsvia_13 AS SELECT * FROM ingest.feature_asIs WHERE file_id=13;
+CREATE VIEW ingest.vw_pk3_001via_9 AS SELECT * FROM ingest.feature_asIs WHERE file_id=9;
+CREATE VIEW ingest.vw_pk3_001via_10 AS SELECT * FROM ingest.feature_asIs WHERE file_id=10;
+```
