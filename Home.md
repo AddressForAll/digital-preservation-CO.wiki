@@ -52,10 +52,18 @@ CREATE VIEW ingest.vw_pk3_001via_10 AS SELECT * FROM ingest.feature_asIs WHERE f
 Depois rodar no terminal:
 ```sh
 pg_dump -n ingest postgres://postgres@localhost/ingest2 | gzip > COLOMBIA_pg_dump_2021-08-16.sql.gz
+
+ls -lh COLOMBIA_pg_dump_2021-08-16.sql.gz
+# ...  847M ago 19 09:37 COLOMBIA_pg_dump_2021-08-16.sql.gz
+sha256sum  COLOMBIA_pg_dump_2021-08-16.sql.gz
+# 757c757eb3b3dbabe31b16e449b19ad8520c56b2ec00fe1c6a33758ba4fe31ec  COLOMBIA_pg_dump_2021-08-16.sql.gz
+md5sum  COLOMBIA_pg_dump_2021-08-16.sql.gz
+# 227f99625cc8eb3d3da50fd5d93fd203  COLOMBIA_pg_dump_2021-08-16.sql.gz
 ```
-para recuperar para uma base `test` usar:
+para recuperar para uma base `test` usar ??:
 
 ```sh
 gunzip COLOMBIA_pg_dump_2021-08-16.sql.gz | psql postgres://postgres@localhost/test
 ```
 
+```
